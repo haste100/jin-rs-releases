@@ -1,49 +1,49 @@
 # jin-rs
 
-Современный и быстрый настольный шахматный клиент для игры на **FICS** (Free Internet Chess Server), написанный на Rust с использованием `egui` / `eframe`.
+A modern and fast desktop chess client for playing on **FICS** (Free Internet Chess Server), written in Rust using `egui` / `eframe`.
 
-[![Latest Release](https://shields.io)](https://github.com)
-[![Platform](https://shields.io)](#скачивание)
+[![Latest Release](https://shields.io)](https://github.com/releases/latest)
+[![Platform](https://shields.io)](#download)
 
 ---
 
-## Скачивание
+## Download
 
-Выберите архив для вашей операционной системы (ссылки всегда ведут на актуальный релиз):
+Select the archive for your operating system (links always lead to the latest release):
 
-| Платформа | Архитектура | Файл для загрузки | Контрольная сумма |
+| Platform | Architecture | Download file | Checksum |
 | :--- | :--- | :--- | :--- |
-| **Windows** (10 / 11) | x86_64 | [**Скачать `jin-rs-windows-x86_64.zip`**](https://github.com) | [`SHA256SUMS.txt`](https://github.com) |
-| **Linux** | x86_64 | [**Скачать `jin-rs-linux-x86_64.tar.gz`**](https://github.com) | [`SHA256SUMS.txt`](https://github.com) |
+| **Windows** (10 / 11) | x86_64 | [**Download `jin-rs-windows-x86_64.zip`**](https://github.com/releases/latest/download/jin-rs-windows-x86_64.zip) | [`SHA256SUMS.txt`](https://github.com/releases/latest/download/SHA256SUMS.txt) |
+| **Linux** | x86_64 | [**Download `jin-rs-linux-x86_64.tar.gz`**](https://github.com/releases/latest/download/jin-rs-linux-x86_64.tar.gz) | [`SHA256SUMS.txt`](https://github.com/releases/latest/download/SHA256SUMS.txt) |
 
-> **Примечание:** Архивы `Source code (zip)` и `Source code (tar.gz)` на странице релизов генерируются платформой GitHub автоматически и содержат только файлы этой страницы. Для запуска программы скачивайте бинарные архивы из таблицы выше.
+> **Note:**The `Source code (zip)` and `Source code (tar.gz)` archives on the releases page are generated automatically by GitHub and contain only the files from this page. To run the program, download the binary archives from the table above.
 
 ---
 
-## Установка и запуск
+## Installation and launch
 
 ### Windows
-1. Скачайте **`jin-rs-windows-x86_64.zip`** и распакуйте его в любую удобную папку.
-2. Запустите **`jin-ui.exe`**.
-3. *Если Windows SmartScreen покажет предупреждение «Система Windows защитила ваш компьютер»*: нажмите **Подробнее** → **Выполнить в любом случае** (сообщение появляется у всех новых приложений без дорогого коммерческого EV-сертификата).
+1. Download **`jin-rs-windows-x86_64.zip`** and unpack it into any convenient folder.
+2. Run **`jin-ui.exe`**.
+3. *If Windows SmartScreen displays the warning “Windows has protected your computer”*: click **More details** → **Run anyway**.
 
 ### Linux
-1. Скачайте и распакуйте архив в терминале:
+1. Download and unpack the archive in the terminal:
    ```bash
    tar -xzf jin-rs-linux-x86_64.tar.gz
    chmod +x jin-ui
    ./jin-ui
    ```
-2. **Системные требования (Ubuntu / Debian):** для работы графического интерфейса должны быть установлены базовые библиотеки GTK3 и XCB:
+2. **System requirements (Ubuntu / Debian):** for the graphical interface to work, the basic GTK3 and XCB libraries must be installed:
    ```bash
    sudo apt-get install -y libgtk-3-0 libxcb-render0 libxcb-shape0 libxcb-xfixes0 libxkbcommon0
    ```
 
 ---
 
-## Проверка целостности файлов (SHA256)
+## File integrity check (SHA256)
 
-Чтобы убедиться, что архив скачался без повреждений, сравните его хеш со значением из `SHA256SUMS.txt`:
+To make sure the archive was downloaded without damage, compare its hash with the value from `SHA256SUMS.txt`:
 
 * **Windows (PowerShell):**
   ```powershell
@@ -54,7 +54,5 @@
   sha256sum -c SHA256SUMS.txt --ignore-missing
   ```
 
----
-
-## Обратная связь
-Нашли ошибку или есть предложение по улучшению? Создайте обращение во вкладке [**Issues**](https://github.com).
+## Feedback
+Found an error or have a suggestion for improvement? Create a request in the [**Issues**](https://github.com/issues) tab.
