@@ -1,49 +1,49 @@
 # jin-rs
 
-A modern and fast desktop chess client for playing on **FICS** (Free Internet Chess Server), written in Rust using `egui` / `eframe`.
+Современный и быстрый настольный шахматный клиент для игры на **FICS** (Free Internet Chess Server), написанный на Rust с использованием `egui` / `eframe`.
 
-[![Latest Release](https://shields.io)](https://github.com/releases/latest)
-[![Platform](https://shields.io)](#download)
+[![Latest Release](https://shields.io{REPO_PATH}?label=Версия&color=brightgreen)](https://github.com{REPO_PATH}/releases/latest)
+[![Platform](https://shields.io)](#скачивание)
 
 ---
 
-## Download
+## Скачивание
 
-Select the archive for your operating system (links always lead to the latest release):
+Выберите архив для вашей операционной системы (ссылки всегда ведут на актуальный релиз):
 
-| Platform | Architecture | Download file | Checksum |
+| Платформа | Архитектура | Файл для загрузки | Контрольная сумма |
 | :--- | :--- | :--- | :--- |
-| **Windows** (10 / 11) | x86_64 | [**Download `jin-rs-windows-x86_64.zip`**](https://github.com/releases/latest/download/jin-rs-windows-x86_64.zip) | [`SHA256SUMS.txt`](https://github.com/releases/latest/download/SHA256SUMS.txt) |
-| **Linux** | x86_64 | [**Download `jin-rs-linux-x86_64.tar.gz`**](https://github.com/releases/latest/download/jin-rs-linux-x86_64.tar.gz) | [`SHA256SUMS.txt`](https://github.com/releases/latest/download/SHA256SUMS.txt) |
+| **Windows** (10 / 11) | x86_64 | [**Скачать `jin-rs-windows-x86_64.zip`**](https://github.com{REPO_PATH}/releases/latest/download/jin-rs-windows-x86_64.zip) | [`SHA256SUMS.txt`](https://github.com{REPO_PATH}/releases/latest/download/SHA256SUMS.txt) |
+| **Linux** | x86_64 | [**Скачать `jin-rs-linux-x86_64.tar.gz`**](https://github.com{REPO_PATH}/releases/latest/download/jin-rs-linux-x86_64.tar.gz) | [`SHA256SUMS.txt`](https://github.com{REPO_PATH}/releases/latest/download/SHA256SUMS.txt) |
 
-> **Note:**The `Source code (zip)` and `Source code (tar.gz)` archives on the releases page are generated automatically by GitHub and contain only the files from this page. To run the program, download the binary archives from the table above.
+> **Примечание:** Архивы `Source code (zip)` и `Source code (tar.gz)` на странице релизов генерируются платформой GitHub автоматически и содержат только файлы этой страницы. Для запуска программы скачивайте бинарные архивы из таблицы выше.
 
 ---
 
-## Installation and launch
+## Установка и запуск
 
 ### Windows
-1. Download **`jin-rs-windows-x86_64.zip`** and unpack it into any convenient folder.
-2. Run **`jin-ui.exe`**.
-3. *If Windows SmartScreen displays the warning “Windows has protected your computer”*: click **More details** → **Run anyway**.
+1. Скачайте **`jin-rs-windows-x86_64.zip`** и распакуйте его в любую удобную папку.
+2. Запустите **`jin-ui.exe`**.
+3. *Если Windows SmartScreen покажет предупреждение «Система Windows защитила ваш компьютер»*: нажмите **Подробнее** → **Выполнить в любом случае**.
 
 ### Linux
-1. Download and unpack the archive in the terminal:
+1. Скачайте и распакуйте архив в терминале:
    ```bash
    tar -xzf jin-rs-linux-x86_64.tar.gz
    chmod +x jin-ui
    ./jin-ui
    ```
-2. **System requirements (Ubuntu / Debian):** for the graphical interface to work, the basic GTK3 and XCB libraries must be installed:
+2. **Системные требования (Ubuntu / Debian):** для работы графического интерфейса должны быть установлены базовые библиотеки GTK3 и XCB:
    ```bash
    sudo apt-get install -y libgtk-3-0 libxcb-render0 libxcb-shape0 libxcb-xfixes0 libxkbcommon0
    ```
 
 ---
 
-## File integrity check (SHA256)
+## Проверка целостности файлов (SHA256)
 
-To make sure the archive was downloaded without damage, compare its hash with the value from `SHA256SUMS.txt`:
+Чтобы убедиться, что архив скачался без повреждений, сравните его хеш со значением из `SHA256SUMS.txt`:
 
 * **Windows (PowerShell):**
   ```powershell
@@ -54,5 +54,7 @@ To make sure the archive was downloaded without damage, compare its hash with th
   sha256sum -c SHA256SUMS.txt --ignore-missing
   ```
 
-## Feedback
-Found an error or have a suggestion for improvement? Create a request in the [**Issues**](https://github.com/issues) tab.
+---
+
+## Обратная связь
+Нашли ошибку или есть предложение по улучшению? Создайте обращение во вкладке [**Issues**](https://github.com{REPO_PATH}/issues).
