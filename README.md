@@ -1,2 +1,60 @@
-# jin-rs-releases
-jin-rs-releases
+# jin-rs
+
+Современный и быстрый настольный шахматный клиент для игры на **FICS** (Free Internet Chess Server), написанный на Rust с использованием `egui` / `eframe`.
+
+[![Latest Release](https://shields.io)](https://github.com)
+[![Platform](https://shields.io)](#скачивание)
+
+---
+
+## Скачивание
+
+Выберите архив для вашей операционной системы (ссылки всегда ведут на актуальный релиз):
+
+| Платформа | Архитектура | Файл для загрузки | Контрольная сумма |
+| :--- | :--- | :--- | :--- |
+| **Windows** (10 / 11) | x86_64 | [**Скачать `jin-rs-windows-x86_64.zip`**](https://github.com) | [`SHA256SUMS.txt`](https://github.com) |
+| **Linux** | x86_64 | [**Скачать `jin-rs-linux-x86_64.tar.gz`**](https://github.com) | [`SHA256SUMS.txt`](https://github.com) |
+
+> **Примечание:** Архивы `Source code (zip)` и `Source code (tar.gz)` на странице релизов генерируются платформой GitHub автоматически и содержат только файлы этой страницы. Для запуска программы скачивайте бинарные архивы из таблицы выше.
+
+---
+
+## Установка и запуск
+
+### Windows
+1. Скачайте **`jin-rs-windows-x86_64.zip`** и распакуйте его в любую удобную папку.
+2. Запустите **`jin-ui.exe`**.
+3. *Если Windows SmartScreen покажет предупреждение «Система Windows защитила ваш компьютер»*: нажмите **Подробнее** → **Выполнить в любом случае** (сообщение появляется у всех новых приложений без дорогого коммерческого EV-сертификата).
+
+### Linux
+1. Скачайте и распакуйте архив в терминале:
+   ```bash
+   tar -xzf jin-rs-linux-x86_64.tar.gz
+   chmod +x jin-ui
+   ./jin-ui
+   ```
+2. **Системные требования (Ubuntu / Debian):** для работы графического интерфейса должны быть установлены базовые библиотеки GTK3 и XCB:
+   ```bash
+   sudo apt-get install -y libgtk-3-0 libxcb-render0 libxcb-shape0 libxcb-xfixes0 libxkbcommon0
+   ```
+
+---
+
+## Проверка целостности файлов (SHA256)
+
+Чтобы убедиться, что архив скачался без повреждений, сравните его хеш со значением из `SHA256SUMS.txt`:
+
+* **Windows (PowerShell):**
+  ```powershell
+  Get-FileHash .\jin-rs-windows-x86_64.zip -Algorithm SHA256
+  ```
+* **Linux:**
+  ```bash
+  sha256sum -c SHA256SUMS.txt --ignore-missing
+  ```
+
+---
+
+## Обратная связь
+Нашли ошибку или есть предложение по улучшению? Создайте обращение во вкладке [**Issues**](https://github.com).
