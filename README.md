@@ -2,8 +2,8 @@
 
 Современный и быстрый настольный шахматный клиент для игры на **FICS** (Free Internet Chess Server), написанный на Rust с использованием `egui` / `eframe`.
 
-[![Latest Release](https://shields.io{REPO_PATH}?label=Версия&color=brightgreen)](https://github.com{REPO_PATH}/releases/latest)
-[![Platform](https://shields.io)](#скачивание)
+[![Latest Release](https://img.shields.io/github/v/release/haste100/jin-rs-releases?label=Версия&color=brightgreen)](https://github.com/haste100/jin-rs-releases/releases/latest)
+[![Platform](https://img.shields.io/badge/Платформы-Windows%20%7C%20Linux-blue)](#скачивание)
 
 ---
 
@@ -13,8 +13,8 @@
 
 | Платформа | Архитектура | Файл для загрузки | Контрольная сумма |
 | :--- | :--- | :--- | :--- |
-| **Windows** (10 / 11) | x86_64 | [**Скачать `jin-rs-windows-x86_64.zip`**](https://github.com{REPO_PATH}/releases/latest/download/jin-rs-windows-x86_64.zip) | [`SHA256SUMS.txt`](https://github.com{REPO_PATH}/releases/latest/download/SHA256SUMS.txt) |
-| **Linux** | x86_64 | [**Скачать `jin-rs-linux-x86_64.tar.gz`**](https://github.com{REPO_PATH}/releases/latest/download/jin-rs-linux-x86_64.tar.gz) | [`SHA256SUMS.txt`](https://github.com{REPO_PATH}/releases/latest/download/SHA256SUMS.txt) |
+| **Windows** (10 / 11) | x86_64 | [**Скачать `jin-rs-windows-x86_64.zip`**](https://github.com/haste100/jin-rs-releases/releases/latest/download/jin-rs-windows-x86_64.zip) | [`SHA256SUMS.txt`](https://github.com/haste100/jin-rs-releases/releases/latest/download/SHA256SUMS.txt) |
+| **Linux** | x86_64 | [**Скачать `jin-rs-linux-x86_64.tar.gz`**](https://github.com/haste100/jin-rs-releases/releases/latest/download/jin-rs-linux-x86_64.tar.gz) | [`SHA256SUMS.txt`](https://github.com/haste100/jin-rs-releases/releases/latest/download/SHA256SUMS.txt) |
 
 > **Примечание:** Архивы `Source code (zip)` и `Source code (tar.gz)` на странице релизов генерируются платформой GitHub автоматически и содержат только файлы этой страницы. Для запуска программы скачивайте бинарные архивы из таблицы выше.
 
@@ -57,4 +57,4 @@
 ---
 
 ## Обратная связь
-Нашли ошибку или есть предложение по улучшению? Создайте обращение во вкладке [**Issues**](https://github.com{REPO_PATH}/issues).
+Нашли ошибку или есть предложение по улучшению? Создайте обращение во вкладке [**Issues**](https://github.com/haste100/jin-rs-releases/issues).
